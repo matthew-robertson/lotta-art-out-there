@@ -16,7 +16,7 @@ import config from "@/config";
 
 export async function getStaticPaths({ paginate }: GetStaticPathsOptions) {
   const posts = await getCollection("posts", ({ data }) => import.meta.env.DEV || !data.draft);
-  kconst tags = getUniqueTags(posts);
+  const tags = getUniqueTags(posts);
 
   return tags.flatMap(({ tag, tagName }) => {
     const tagPosts = getSortedPosts(

@@ -21,7 +21,7 @@ dayjs.extend(timezone);
  * timezone, so the byline shows that day unless a later `modDatetime` is set.
  */
 export function postFilter({ data }: CollectionEntry<"posts">) {
-  if (data.draft) return false;
+  if (data.draft && !import.meta.env.dev) return false;
   if (import.meta.env.DEV) return true;
 
   const tz = resolveTimezone(data.timezone ?? config.site.timezone);

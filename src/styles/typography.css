@@ -44,6 +44,7 @@
 
     a {
       @apply text-foreground hover:text-accent wrap-break-word decoration-dashed underline-offset-4 focus-visible:no-underline;
+      @apply decoration-accent;
     }
 
     ul {
@@ -72,6 +73,16 @@
 
     figcaption {
       @apply opacity-75;
+    }
+
+    figure {
+      img {
+        @apply mb-0;
+      }
+
+      figcaption {
+        @apply mt-2;
+      }
     }
 
     table {

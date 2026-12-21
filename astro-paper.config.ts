@@ -2,7 +2,7 @@ import { defineAstroPaperConfig } from "./src/types/config";
 
 export default defineAstroPaperConfig({
   site: {
-    url: "https://matthew-robertson.github.io",
+    url: "https://matthemagician.ca",
     title: "Lotta Art Out There",
     description: "A personal site that's a little more personal",
     author: "Matthemagician",
